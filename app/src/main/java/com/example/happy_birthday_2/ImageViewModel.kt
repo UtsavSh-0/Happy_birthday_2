@@ -1,17 +1,16 @@
 package com.example.happy_birthday_2
 
+import android.net.Uri
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 
-class Score_View_Model: ViewModel(){
-    var score by mutableStateOf(value = 0)
+class ImageViewModel: ViewModel() {
+    var uri: Uri? by mutableStateOf(null)
         private set
-    fun increment(){
-        score++
-    }
-    fun decrement(){
-        score--
+
+    fun updateUri(newUri: Uri?) {
+        uri = newUri
     }
 }
