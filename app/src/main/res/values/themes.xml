@@ -2,4 +2,14 @@
 <resources>
 
     <style name="Theme.Happy_birthday_2" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Transparent" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+<!--    <splash api-->
+    <style name="Theme.MySplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@android:color/white</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/img</item>
+        <item name="postSplashScreenTheme">@style/Theme.Happy_birthday_2</item>
+    </style>
 </resources>
