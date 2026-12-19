@@ -19,7 +19,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             Happy_birthday_2Theme {
-                
+                SharedPreferences(this)
             }
         }
     }
